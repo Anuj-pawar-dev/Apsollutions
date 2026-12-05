@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Apsollutions
 
 Marketing website for **Apsollutions** — websites for local businesses and a cafe/restaurant management system — plus a fully interactive demo of the restaurant dashboard.
@@ -92,3 +93,6 @@ No street address is displayed anywhere by design; the footer and contact page s
 - Demo data is fictional and stored in React state — refreshing resets it. Nothing is sent to a server.
 - All illustrations, dashboard previews and case study visuals are CSS/SVG; there are no image assets to optimise or license.
 - Animations respect `prefers-reduced-motion`.
+
+# Apsollutions
+>>>>>>> origin/main
