@@ -1,36 +1,94 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Apsollutions
 
-## Getting Started
+Marketing website for **Apsollutions** — websites for local businesses and a cafe/restaurant management system — plus a fully interactive demo of the restaurant dashboard.
 
-First, run the development server:
+Built with **Next.js 16 (App Router)**, **React 19**, **TypeScript** and **Tailwind CSS v4**.
+
+---
+
+## What's inside
+
+| Route | Purpose |
+| --- | --- |
+| `/` | Home: hero, services, restaurant system, process, work, testimonials, pricing preview, FAQ |
+| `/services` | Website services, packages, local SEO, care plans, add-ons |
+| `/restaurant-system` | Product page: features, before/after, 3-day rollout, plans, hardware |
+| `/demo` | Interactive dashboard — overview, orders, menu, tables (all client-side) |
+| `/pricing` | Packages, comparison table, system plans, add-ons, terms |
+| `/work` | Three case studies plus a smaller project list |
+| `/about` | Story, timeline, values, team |
+| `/contact` | Validated enquiry form, direct contact channels, next steps |
+| `/privacy`, `/terms` | Plain-language legal pages |
+| `/api/enquiry` | Validates form submissions and forwards them to a webhook |
+
+Also included: responsive header/mobile menu, sitemap, robots.txt, 404 page, local-business JSON-LD, branded favicon.
+
+## Run locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Production checks:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npx tsc --noEmit
+npx eslint .
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Editing your content
 
-## Learn More
+Everything marketing-related lives in two files:
 
-To learn more about Next.js, take a look at the following resources:
+- **`src/lib/site.ts`** — business name, phone, WhatsApp number, email, city, hours, social links, site URL, copyright year.
+- **`src/lib/content.ts`** — services, system features, process steps, packages and prices, add-ons, stats, case studies, testimonials, FAQs, team, values.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The demo's sample data is in `src/components/demo/demo-data.ts` (menu, orders, tables, reservations).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Colours, fonts and shared styling live in `src/app/globals.css` (Tailwind v4 `@theme` tokens).
 
-## Deploy on Vercel
+## Contact form
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Out of the box the form validates, then falls back to **email + WhatsApp** with the message pre-filled — no backend account needed.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+To deliver enquiries straight to an inbox, point `ENQUIRY_WEBHOOK_URL` at any endpoint that accepts JSON (Formspree, Zapier, Make, n8n, a Google Apps Script web app, or your own handler):
+
+```bash
+cp .env.example .env.local
+# then set ENQUIRY_WEBHOOK_URL
+```
+
+The API route sends `name`, `business`, `phone`, `email`, `service`, `budget`, `message`, `source` and `submittedAt`. If your endpoint requires a bearer token, set `ENQUIRY_WEBHOOK_SECRET`.
+
+## Deploy
+
+Deploys as-is on Vercel (recommended) or any Node host (`npm run build && npm start`). All marketing pages are prerendered; only `/api/enquiry` runs on demand.
+
+1. Add your domain in the host dashboard.
+2. Update `siteConfig.url` in `src/lib/site.ts` to the real domain.
+3. Add the webhook environment variable if you want inbox delivery.
+
+## Replace before launch
+
+The site is fully built but uses placeholder business content. Swap these:
+
+- [ ] Phone, WhatsApp number and email in `src/lib/site.ts`
+- [ ] Social media links (currently point to the platforms' home pages)
+- [ ] Domain in `siteConfig.url` (used in metadata and sitemap)
+- [ ] Prices and package inclusions in `src/lib/content.ts`
+- [ ] Client names, case studies, testimonials and their metrics (all illustrative)
+- [ ] Team names and photos/initials
+- [ ] GST number, legal entity name and legal page review
+- [ ] Demo restaurant name/location if you want it to match a real client
+- [ ] Google Analytics / Search Console IDs if you want tracking
+
+No street address is displayed anywhere by design; the footer and contact page show the city only.
+
+## Notes
+
+- Demo data is fictional and stored in React state — refreshing resets it. Nothing is sent to a server.
+- All illustrations, dashboard previews and case study visuals are CSS/SVG; there are no image assets to optimise or license.
+- Animations respect `prefers-reduced-motion`.
