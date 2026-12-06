@@ -19,7 +19,6 @@ const pages = [
   ["services", "/services"],
   ["restaurant", "/restaurant-system"],
   ["pricing", "/pricing"],
-  ["work", "/work"],
   ["about", "/about"],
   ["contact", "/contact"],
   ["demo", "/demo"],

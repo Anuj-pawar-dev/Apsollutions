@@ -45,6 +45,5 @@ export const navLinks = [
   { label: "Restaurant System", href: "/restaurant-system" },
   { label: "Demo", href: "/demo" },
   { label: "Pricing", href: "/pricing" },
-  { label: "Work", href: "/work" },
   { label: "About", href: "/about" },
 ] as const;

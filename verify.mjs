@@ -13,10 +13,10 @@ page.on("pageerror", (err) => errors.push(err.message));
 
 // 1. Scroll reveal
 await page.goto(base + "/", { waitUntil: "networkidle" });
-const work = page.locator("#work .reveal").first();
-await work.scrollIntoViewIfNeeded();
+const reveal = page.locator(".reveal").first();
+await reveal.scrollIntoViewIfNeeded();
 await page.waitForTimeout(900);
-const opacity = await work.evaluate((el) => getComputedStyle(el).opacity);
+const opacity = await reveal.evaluate((el) => getComputedStyle(el).opacity);
 check("reveal becomes visible on scroll", Number(opacity) > 0.9, `opacity=${opacity}`);
 
 // 2. Demo order lifecycle

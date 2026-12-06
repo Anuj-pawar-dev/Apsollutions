@@ -3,7 +3,6 @@ import {
   ArrowRight,
   CalendarCheck,
   Check,
-  Clock,
   CreditCard,
   HardDrive,
   MessageCircle,
@@ -11,9 +10,7 @@ import {
   PlayCircle,
   Printer,
   QrCode,
-  Quote,
   Smartphone,
-  Star,
   Tablet,
   TrendingUp,
   Wifi,
@@ -26,7 +23,7 @@ import { FaqAccordion } from "@/components/faq-accordion";
 import { CtaBand } from "@/components/cta-band";
 import { Reveal } from "@/components/reveal";
 import { Badge, ButtonLink, SectionHeading } from "@/components/ui";
-import { systemFeatures, systemPlans, demoRestaurant } from "@/lib/content";
+import { systemFeatures, systemPlans } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Cafe & restaurant management system",
@@ -140,7 +137,7 @@ export default function RestaurantSystemPage() {
             <span className="gradient-text">one calm screen.</span>
           </>
         }
-        description="Menus, QR ordering, tables, kitchen tickets, GST bills, stock and reports — designed with 12 working restaurants, not in a boardroom."
+        description="Menus, QR ordering, tables, kitchen tickets, GST bills, stock and reports — designed with working restaurants, not in a boardroom."
         actions={
           <>
             <ButtonLink href="/contact" size="lg" withArrow>
@@ -346,10 +343,6 @@ export default function RestaurantSystemPage() {
               </Reveal>
             ))}
           </ol>
-          <p className="mt-6 flex items-center justify-center gap-2 text-xs text-ink-400">
-            <Clock className="size-3.5" aria-hidden />
-            Average setup time across our last 10 restaurants: 2.6 working days.
-          </p>
         </div>
       </section>
 
@@ -372,63 +365,15 @@ export default function RestaurantSystemPage() {
           </div>
           <p className="mt-6 text-center text-xs text-ink-400">
             All plans include free menu setup, unlimited orders, and data export.
-            Prices exclusive of GST.
+            Prices exclusive of applicable taxes.
           </p>
         </div>
       </section>
 
-      {/* Social proof + hardware */}
+      {/* Hardware */}
       <section className="border-y border-ink-100 bg-ink-50/60 py-20 sm:py-24">
-        <div className="container-x grid gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+        <div className="container-x">
           <Reveal>
-            <div className="rounded-2xl border border-ink-200 bg-white p-7 sm:p-9">
-              <div className="flex gap-0.5 text-amber-500">
-                {Array.from({ length: 5 }).map((_, index) => (
-                  <Star
-                    key={index}
-                    className="size-4 fill-current"
-                    aria-hidden
-                  />
-                ))}
-              </div>
-              <Quote className="mt-5 size-7 text-brand-100" aria-hidden />
-              <blockquote className="mt-3 text-lg leading-relaxed text-ink-800">
-                “We were writing orders on pads and losing track of tables during
-                the Sunday rush. Now the floor runs itself and I can see the day&apos;s
-                numbers before I leave.”
-              </blockquote>
-              <div className="mt-6 flex items-center gap-3 border-t border-ink-100 pt-5">
-                <span className="flex size-11 items-center justify-center rounded-full bg-brand-600 bg-gradient-to-br from-brand-600 to-brand-800 text-xs font-semibold text-white">
-                  RD
-                </span>
-                <div>
-                  <p className="text-sm font-semibold text-ink-900">
-                    Rohan Deshmukh
-                  </p>
-                  <p className="text-xs text-ink-400">
-                    Owner, {demoRestaurant.name} · {demoRestaurant.location}
-                  </p>
-                </div>
-              </div>
-              <dl className="mt-7 grid grid-cols-2 gap-4 border-t border-ink-100 pt-5 sm:grid-cols-4">
-                {[
-                  ["38%", "repeat orders"],
-                  ["40 sec", "avg. billing"],
-                  ["12k+", "orders / month"],
-                  ["99.9%", "uptime"],
-                ].map(([value, label]) => (
-                  <div key={label}>
-                    <dt className="text-[10px] text-ink-400">{label}</dt>
-                    <dd className="text-base font-semibold text-ink-900">
-                      {value}
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
-          </Reveal>
-
-          <Reveal delay={100}>
             <SectionHeading
               eyebrow="Hardware & integrations"
               align="left"

@@ -12,7 +12,6 @@ import {
   ShieldCheck,
   Smartphone,
   Sparkles,
-  Star,
   Wrench,
 } from "lucide-react";
 import { PageHero } from "@/components/page-hero";
@@ -206,8 +205,8 @@ export default function ServicesPage() {
             ))}
           </div>
           <p className="mt-6 text-center text-xs text-ink-400">
-            All prices exclusive of GST. Domain and hosting included for the first
-            year. Additional pages ₹2,499 each.
+            All prices exclusive of applicable taxes. Domain and hosting included
+            for the first year. Additional pages ₹2,499 each.
           </p>
         </div>
       </section>
@@ -258,19 +257,16 @@ export default function ServicesPage() {
               <div className="space-y-3 p-5">
                 {[
                   {
-                    name: "Sunrise Dental Clinic",
-                    rating: "4.9 (128)",
+                    name: "Your business",
                     tag: "Open · 1.2 km",
                     top: true,
                   },
                   {
                     name: "Smile Care Studio",
-                    rating: "4.6 (74)",
                     tag: "Open · 2.4 km",
                   },
                   {
                     name: "City Dental Works",
-                    rating: "4.4 (52)",
                     tag: "Closes 8 pm",
                   },
                 ].map((result, index) => (
@@ -288,12 +284,9 @@ export default function ServicesPage() {
                     <div className="min-w-0 flex-1">
                       <p className="flex items-center gap-1.5 text-sm font-semibold text-ink-900">
                         {result.name}
-                        {result.top ? (
-                          <Star className="size-3.5 fill-amber-400 text-amber-400" aria-hidden />
-                        ) : null}
                       </p>
                       <p className="text-[11px] text-ink-400">
-                        {result.rating} · {result.tag}
+                        {result.tag}
                       </p>
                       <div className="mt-2 flex gap-1.5">
                         <span className="rounded bg-white px-2 py-0.5 text-[9px] font-medium text-brand-700 ring-1 ring-brand-100">
@@ -307,24 +300,10 @@ export default function ServicesPage() {
                   </div>
                 ))}
               </div>
-              <div className="grid grid-cols-3 divide-x divide-ink-100 border-t border-ink-100 bg-ink-50/40 text-center">
-                {[
-                  { value: "+112%", label: "Calls in 90 days" },
-                  { value: "Top 3", label: "Map pack" },
-                  { value: "38", label: "New reviews" },
-                ].map((metric) => (
-                  <div key={metric.label} className="px-2 py-3">
-                    <p className="text-sm font-semibold text-ink-900">
-                      {metric.value}
-                    </p>
-                    <p className="text-[9px] text-ink-400">{metric.label}</p>
-                  </div>
-                ))}
-              </div>
             </div>
             <p className="mt-3 text-center text-[11px] text-ink-400">
-              Illustrative report from a local clinic client. Results vary by
-              category and competition.
+              Illustrative example of how a local business can appear in the map
+              pack. Results vary by category and competition.
             </p>
           </Reveal>
         </div>

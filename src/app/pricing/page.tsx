@@ -82,7 +82,7 @@ export default function PricingPage() {
         <div className="mx-auto mt-8 flex max-w-xl flex-wrap items-center justify-center gap-2">
           {[
             "Fixed-price quotes",
-            "GST invoices",
+            "Written invoices",
             "50/50 payment",
             "No lock-in",
           ].map((item) => (
@@ -275,9 +275,9 @@ export default function PricingPage() {
                   "You approve the proposal before we begin. Extra work is quoted separately — never added silently.",
               },
               {
-                title: "GST invoice for everything",
+                title: "A written invoice for everything",
                 description:
-                  "Registered business with GST. Every project and subscription is invoiced properly.",
+                  "Every project and subscription is invoiced in writing, with the scope and amount spelled out.",
               },
             ].map((item) => (
               <div key={item.title} className="rounded-2xl border border-ink-200 bg-white p-5">

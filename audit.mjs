@@ -1,7 +1,7 @@
 import { chromium } from "playwright";
 
 const base = "http://localhost:3000";
-const routes = ["/", "/services", "/restaurant-system", "/pricing", "/work", "/about", "/contact", "/demo", "/privacy", "/terms"];
+const routes = ["/", "/services", "/restaurant-system", "/pricing", "/about", "/contact", "/demo", "/privacy", "/terms"];
 const viewports = [
   { name: "desktop", width: 1440, height: 900 },
   { name: "tablet", width: 820, height: 1080 },

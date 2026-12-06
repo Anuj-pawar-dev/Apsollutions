@@ -43,7 +43,8 @@ export function CtaBand({
             <ButtonLink
               href="/contact"
               size="lg"
-              className="w-full bg-white text-ink-900 shadow-lg shadow-brand-950/20 hover:bg-brand-50"
+              variant="secondary"
+              className="w-full shadow-lg shadow-brand-950/20"
             >
               Book a free consultation
               <ArrowRight className="size-4" aria-hidden />

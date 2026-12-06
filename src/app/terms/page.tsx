@@ -44,7 +44,10 @@ export default function TermsPage() {
                 Care plans and subscriptions may be cancelled with 30 days&apos;
                 notice; fees already paid are not refunded pro-rata.
               </li>
-              <li>All prices are exclusive of GST unless stated otherwise.</li>
+              <li>
+                All prices are exclusive of applicable taxes unless stated
+                otherwise.
+              </li>
             </ul>
           ),
         },

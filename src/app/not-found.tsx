@@ -35,7 +35,6 @@ export default function NotFound() {
             ["Restaurant system", "/restaurant-system"],
             ["Demo", "/demo"],
             ["Pricing", "/pricing"],
-            ["Work", "/work"],
           ].map(([label, href]) => (
             <a key={href} href={href} className="hover:text-brand-700">
               {label}

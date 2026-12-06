@@ -42,3 +42,6 @@ next-env.d.ts
 
 /key
 /key.pub
+/dist/
+.vinext/
+.cloudflare/

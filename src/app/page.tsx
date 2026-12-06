@@ -1,11 +1,8 @@
 import { Hero } from "@/components/home/hero";
-import { TrustMarquee } from "@/components/home/trust-marquee";
 import { ServicesSection } from "@/components/home/services-section";
 import { SystemSection } from "@/components/home/system-section";
 import { WhySection } from "@/components/home/why-section";
 import { ProcessSection } from "@/components/home/process-section";
-import { WorkSection } from "@/components/home/work-section";
-import { TestimonialsSection } from "@/components/home/testimonials-section";
 import { PricingSection } from "@/components/home/pricing-section";
 import { FaqSection } from "@/components/home/faq-section";
 import { CtaBand } from "@/components/cta-band";
@@ -46,13 +43,10 @@ export default function HomePage() {
         }}
       />
       <Hero />
-      <TrustMarquee />
       <ServicesSection />
       <SystemSection />
       <WhySection />
       <ProcessSection />
-      <WorkSection />
-      <TestimonialsSection />
       <PricingSection />
       <FaqSection />
       <CtaBand />

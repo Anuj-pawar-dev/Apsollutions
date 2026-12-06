@@ -41,8 +41,8 @@ export function PricingSection() {
         </div>
 
         <p className="mt-4 text-center text-[11px] text-ink-400">
-          Prices exclusive of GST. Custom requirements are quoted in writing
-          before any work begins.
+          Prices exclusive of applicable taxes. Custom requirements are quoted
+          in writing before any work begins.
         </p>
       </div>
     </section>

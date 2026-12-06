@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Clock, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
+import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { Logo } from "@/components/logo";
 import {
   FacebookIcon,
@@ -10,7 +10,6 @@ import { locationLabel, siteConfig } from "@/lib/site";
 
 const companyLinks = [
   { label: "About us", href: "/about" },
-  { label: "Our work", href: "/work" },
   { label: "Pricing", href: "/pricing" },
   { label: "Demo", href: "/demo" },
   { label: "Contact", href: "/contact" },
@@ -60,10 +59,6 @@ export function SiteFooter() {
                 );
               })}
             </div>
-            <p className="mt-6 inline-flex items-center gap-2 rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-xs text-ink-300">
-              <ShieldCheck className="size-4 text-mint-500" aria-hidden />
-              GST registered · Invoices for every project
-            </p>
           </div>
 
           <div className="lg:col-span-2">

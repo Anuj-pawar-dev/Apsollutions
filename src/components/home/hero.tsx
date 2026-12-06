@@ -1,7 +1,6 @@
-import { ArrowRight, Check, Clock3, PlayCircle, Star } from "lucide-react";
+import { ArrowRight, Check, Clock3, PlayCircle } from "lucide-react";
 import { ButtonLink, Badge } from "@/components/ui";
 import { DashboardPreview } from "@/components/home/dashboard-preview";
-import { stats } from "@/lib/content";
 import { siteConfig } from "@/lib/site";
 
 const assurances = [
@@ -66,40 +65,6 @@ export function Hero() {
             </ul>
 
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4 border-t border-ink-100 pt-6">
-              <div className="flex items-center gap-3">
-                <div className="flex -space-x-2">
-                  {["RD", "AK", "IS", "SP"].map((initials, index) => (
-                    <span
-                      key={initials}
-                      className={`flex size-9 items-center justify-center rounded-full border-2 border-white text-[10px] font-semibold text-white ${
-                        ["bg-brand-600", "bg-ink-800", "bg-[#047857]", "bg-[#92400e]"][index]
-                      }`}
-                    >
-                      {initials}
-                    </span>
-                  ))}
-                </div>
-                <div>
-                  <div className="flex items-center gap-0.5 text-amber-500">
-                    {Array.from({ length: 5 }).map((_, index) => (
-                      <Star
-                        key={index}
-                        className="size-3.5 fill-current"
-                        aria-hidden
-                      />
-                    ))}
-                    <span className="ml-1 text-xs font-semibold text-ink-800">
-                      4.9/5
-                    </span>
-                  </div>
-                  <p className="text-xs text-ink-400">
-                    From 40+ local businesses
-                  </p>
-                </div>
-              </div>
-
-              <div className="hidden h-8 w-px bg-ink-100 sm:block" />
-
               <div className="flex items-center gap-2 text-xs text-ink-500">
                 <Clock3 className="size-4 text-brand-600" aria-hidden />
                 We reply {siteConfig.responseTime}
@@ -123,25 +88,6 @@ export function Hero() {
             </p>
           </div>
         </div>
-
-        <dl className="mt-14 grid grid-cols-2 gap-y-8 border-t border-ink-100 pt-8 sm:mt-16 md:grid-cols-4">
-          {stats.map((stat) => (
-            <div
-              key={stat.label}
-              className="px-2 md:border-l md:border-ink-100 md:px-4 md:first:border-l-0"
-            >
-              <dt className="sr-only">{stat.label}</dt>
-              <dd>
-                <span className="block text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl">
-                  {stat.value}
-                </span>
-                <span className="mt-1 block text-xs text-ink-500 sm:text-sm">
-                  {stat.label}
-                </span>
-              </dd>
-            </div>
-          ))}
-        </dl>
       </div>
     </section>
   );

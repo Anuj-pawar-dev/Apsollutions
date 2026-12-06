@@ -378,112 +378,6 @@ export const addOns = [
   { name: "Extra language (Hindi / Marathi)", price: "₹3,999" },
 ];
 
-export const stats = [
-  { value: "40+", label: "Local businesses launched" },
-  { value: "12,000+", label: "Orders processed every month" },
-  { value: "4.9/5", label: "Average client rating" },
-  { value: "7 days", label: "Average time to launch" },
-];
-
-export const clientNames = [
-  "Cafe Aroma",
-  "Sunrise Dental",
-  "GreenLeaf Organics",
-  "Urban Cuts",
-  "Hotel Shreyas",
-  "Bloom Fitness",
-];
-
-export type CaseStudy = {
-  name: string;
-  category: string;
-  location: string;
-  summary: string;
-  results: string[];
-  accent: string;
-  tags: string[];
-};
-
-export const caseStudies: CaseStudy[] = [
-  {
-    name: "Cafe Aroma",
-    category: "Cafe & restaurant system",
-    location: "Baner, Pune",
-    summary:
-      "A 42-seat cafe running QR menus, table service and billing on one screen — with the owner checking sales from home.",
-    results: [
-      "38% more repeat orders in 90 days",
-      "Billing time down to about 40 seconds",
-      "Zero menu reprints since launch",
-    ],
-    accent: "from-amber-500 to-orange-600",
-    tags: ["QR menu", "Billing", "Tables", "Reports"],
-  },
-  {
-    name: "Sunrise Dental Clinic",
-    category: "Website + local SEO",
-    location: "Wakad, Pune",
-    summary:
-      "Rebuilt around appointment booking instead of a digital brochure, with the Google profile properly set up.",
-    results: [
-      "2.4× more appointment calls",
-      "Top 3 for “dentist in Wakad”",
-      "22 new patients a month on average",
-    ],
-    accent: "from-sky-500 to-blue-700",
-    tags: ["Website", "Bookings", "Local SEO"],
-  },
-  {
-    name: "GreenLeaf Organics",
-    category: "Website + online ordering",
-    location: "Kothrud, Pune",
-    summary:
-      "A small organic store that wanted to sell beyond its street — now takes WhatsApp and online orders daily.",
-    results: [
-      "₹1.2 lakh in online sales in month one",
-      "62% of orders arrive via WhatsApp",
-      "Loads in under one second",
-    ],
-    accent: "from-emerald-500 to-teal-700",
-    tags: ["Website", "Payments", "WhatsApp"],
-  },
-];
-
-export const testimonials = [
-  {
-    quote:
-      "We stopped juggling three different apps. Orders, tables and bills are on one screen, and my staff picked it up in a single day.",
-    name: "Rohan Deshmukh",
-    role: "Owner, Cafe Aroma",
-    location: "Baner, Pune",
-    initials: "RD",
-  },
-  {
-    quote:
-      "Our old website looked fine but never brought patients. Apsollutions rebuilt it around bookings and the phone started ringing within a month.",
-    name: "Dr. Anjali Kulkarni",
-    role: "Sunrise Dental Clinic",
-    location: "Wakad, Pune",
-    initials: "AK",
-  },
-  {
-    quote:
-      "They explained everything in plain language, delivered in nine days and still answer my messages months later. That's rare.",
-    name: "Imran Shaikh",
-    role: "Owner, Urban Cuts",
-    location: "Kothrud, Pune",
-    initials: "IS",
-  },
-  {
-    quote:
-      "The daily sales report is the first thing I check with my morning tea. I finally know which dishes actually make money.",
-    name: "Sneha Patil",
-    role: "Co-founder, Hotel Shreyas",
-    location: "FC Road, Pune",
-    initials: "SP",
-  },
-];
-
 export type Faq = { question: string; answer: string };
 
 export const faqs: Faq[] = [
@@ -505,7 +399,7 @@ export const faqs: Faq[] = [
   {
     question: "How do payments work?",
     answer:
-      "Websites are 50% to begin and 50% at launch. The restaurant system is billed monthly or annually, with a small one-time setup fee and a 14-day free trial. Everything is invoiced with GST.",
+      "Websites are 50% to begin and 50% at launch. The restaurant system is billed monthly or annually, with a small one-time setup fee and a 14-day free trial. You receive a written invoice for every payment.",
   },
   {
     question: "Will the restaurant system work if my internet drops?",
@@ -639,13 +533,13 @@ export const aboutTimeline = [
     year: "2023",
     title: "The system grew up",
     description:
-      "Tables, reservations, inventory and reports were added with feedback from 12 restaurants using it every day.",
+      "Tables, reservations, inventory and reports were added with feedback from the restaurants using it every day.",
   },
   {
     year: "2024",
-    title: "40+ businesses",
+    title: "More local businesses",
     description:
-      "A small team in Pune now supports cafes, clinics and stores across Maharashtra and beyond.",
+      "A small team now supports cafes, clinics and stores across Maharashtra and beyond.",
   },
 ];
 
@@ -671,7 +565,6 @@ export const team = [
 ];
 
 export const trustBadges = [
-  { label: "GST registered", icon: ShieldCheck },
   { label: "Fixed-price projects", icon: IndianRupee },
   { label: "Local support in Pune", icon: MapPin },
   { label: "14-day free trial", icon: Sparkles },

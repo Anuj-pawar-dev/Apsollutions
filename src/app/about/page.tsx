@@ -4,7 +4,7 @@ import { PageHero } from "@/components/page-hero";
 import { CtaBand } from "@/components/cta-band";
 import { Reveal } from "@/components/reveal";
 import { ButtonLink, SectionHeading } from "@/components/ui";
-import { aboutTimeline, stats, team, values } from "@/lib/content";
+import { aboutTimeline, team, values } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "About Apsollutions",
@@ -35,16 +35,11 @@ export default function AboutPage() {
             <span className="gradient-text">allergic to fluff.</span>
           </>
         }
-        description="We started because a friend's cafe was losing orders on paper slips. Four years later we build websites and software for 40+ local businesses — still with the same test: does it make the owner's day easier?"
+        description="We started because a friend's cafe was losing orders on paper slips. Since then we build websites and software for local businesses — still with the same test: does it make the owner's day easier?"
         actions={
-          <>
-            <ButtonLink href="/contact" size="lg" withArrow>
-              Talk to us
-            </ButtonLink>
-            <ButtonLink href="/work" size="lg" variant="secondary">
-              See our work
-            </ButtonLink>
-          </>
+          <ButtonLink href="/contact" size="lg" withArrow>
+            Talk to us
+          </ButtonLink>
         }
       />
 
@@ -59,21 +54,20 @@ export default function AboutPage() {
             />
             <div className="mt-5 space-y-4 text-sm leading-relaxed text-ink-500 sm:text-[15px]">
               <p>
-                In 2021, a friend who ran a 42-seat cafe in Baner asked for
+                In 2021, a friend who ran a small cafe in Baner asked for
                 help. His waiters were writing orders on pads, the kitchen was
                 shouting for tickets, and every month ended with a calculator
                 and an argument about missing bills. We built a simple order
-                screen over a weekend. It never went back to paper.
+                screen over a weekend.
               </p>
               <p>
-                Word spread to the shops around him — a dentist, a salon, an
-                organic store. They all had the same problem in different
-                clothes: a website that looked fine but brought no customers,
+                The shops nearby — a dentist, a salon, an organic store — had
+                the same problem in different clothes: a website that looked fine but brought no customers,
                 or no website at all, and software designed for chains with a
                 head office.
               </p>
               <p>
-                Today Apsollutions is a five-person team working out of Nagpur. We
+                Today Apsollutions is a small team working out of Nagpur. We
                 do two things properly: the website that makes a local business
                 look and feel credible, and the system that runs its counter.
                 We keep the client list small on purpose, so the person who
@@ -84,9 +78,7 @@ export default function AboutPage() {
             <div className="mt-7 flex flex-wrap gap-2">
               {[
                 "Founded in 2021",
-                "40+ businesses",
                 "Nagpur, Maharashtra",
-                "GST registered",
               ].map((item) => (
                 <span
                   key={item}
@@ -174,27 +166,6 @@ export default function AboutPage() {
               </Reveal>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Stats */}
-      <section className="border-y border-ink-100 bg-ink-50/60 py-14">
-        <div className="container-x">
-          <dl className="grid grid-cols-2 gap-8 md:grid-cols-4">
-            {stats.map((stat) => (
-              <div key={stat.label} className="text-center">
-                <dt className="sr-only">{stat.label}</dt>
-                <dd>
-                  <span className="block text-3xl font-semibold tracking-tight text-ink-900">
-                    {stat.value}
-                  </span>
-                  <span className="mt-1 block text-xs text-ink-500">
-                    {stat.label}
-                  </span>
-                </dd>
-              </div>
-            ))}
-          </dl>
         </div>
       </section>
 
